@@ -1,7 +1,7 @@
 import csv
 import os
 
-name = input("Enter student name: ")
+name = input("Enter student full name: ")
 subjects = ["Python", "Database", "Maths", "English", "Computer" ]
 marks = []
 for subject in subjects:
@@ -47,6 +47,7 @@ with open(file_name, "a", newline="") as file:
             result
         ])
 print("\nResults saved to student_results.csv")
+
 
 
 
